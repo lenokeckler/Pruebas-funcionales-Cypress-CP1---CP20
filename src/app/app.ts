@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('e2e-app');
+  protected readonly title = signal('evershop-auth-e2e');
 }
